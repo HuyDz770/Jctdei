@@ -1,0 +1,5 @@
+{
+  "name": "Glassmorphism Countdown",
+  "description": "A web replica of a Flutter glassmorphism countdown timer.",
+  "requestFramePermissions": []
+}
